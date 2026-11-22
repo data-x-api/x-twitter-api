@@ -21,7 +21,7 @@ SOURCE = "gh-x-twitter-api"
 SIGN_UP = f"https://dataxapi.com/zh/signin/?button={SOURCE}"
 ENDPOINT = "x.posts.search"
 PARAM = "query"
-PRICE = Decimal("0.002")  # 现价见 https://dataxapi.com/zh/apis/x/posts/search/
+PRICE = Decimal("0.002")  # 现价见 https://dataxapi.com/zh/apis/x/posts/search/?ref=gh-x-twitter-api
 
 
 def flatten(item: dict, prefix: str = "") -> dict:
