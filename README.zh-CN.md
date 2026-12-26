@@ -119,25 +119,25 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ### 推特（X）API 替代方案：每 1,000 条推文多少钱，逐家对比
 
-X 官方 API 读 1,000 条推文 $5（每条 $0.005）。用 DataXAPI，搜帖子或取一个账号最新的帖子每次 $0.002、约 20 条，1,000 条约 $0.1，不用订阅，也不用 X 开发者账号。其他几家公开的价格在 $0.1 到 $1.5 之间，有的要先买月度套餐（2026-12-03 读取各家价格页）。
+X 官方 API 读 1,000 条推文 $5（每条 $0.005）。用 DataXAPI，搜帖子或取一个账号最新的帖子每次 $0.002、约 20 条，1,000 条约 $0.1，不用订阅，也不用 X 开发者账号。其他几家公开的价格在 $0.1 到 $1.5 之间，有的要先买月度套餐（2026-12-03 读取各家价格页）。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/x-twitter-api-alternatives-price-per-1000-tweets/?ref=gh-x-twitter-api
 
 ### 盯推特账号，X 官方 API 太贵怎么办
 
-20 个账号每天查一次，用 DataXAPI 一个月 $1.2：x.users.posts.list 按账号名取最新帖子，约 20 条一次 $0.002，不用 X 开发者账号。X 官方按返回的内容计价，读一条帖子 $0.005（2026-11-04 读取它的价格页）。
+20 个账号每天查一次，用 DataXAPI 一个月 $1.2：x.users.posts.list 按账号名取最新帖子，约 20 条一次 $0.002，不用 X 开发者账号。X 官方按返回的内容计价，读一条帖子 $0.005（2026-11-04 读取它的价格页）。DataXAPI 有多个X（推特）接口，一次 $0.0003 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/watch-x-accounts-official-api-too-expensive/?ref=gh-x-twitter-api
 
 ### 怎么只取一个 X（推特）账号自己发的帖子，不要转推？
 
-1 次调用一页：x.users.posts.list 传账号名，默认 tab=posts 取主页“帖子”栏，$0.002 一页；栏里的转推用 ext.is_retweet 标出，去掉这些就是他自己发的。tab=replies 只给他自己发的回复，tab=media 是带图和视频的。
+1 次调用一页：x.users.posts.list 传账号名，默认 tab=posts 取主页“帖子”栏，$0.002 一页；栏里的转推用 ext.is_retweet 标出，去掉这些就是他自己发的。tab=replies 只给他自己发的回复，tab=media 是带图和视频的。DataXAPI 有多个X（推特）接口，一次 $0.0003 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/x-own-posts-without-retweets/?ref=gh-x-twitter-api
 
 ### 怎么查某个国家的 X 热搜？
 
-调 DataXAPI 的 X（推特）趋势榜接口，region 传国家的两位代码，就能拿到这个国家当前前 30 个趋势和名次。支持 10 个国家：US、GB、CA、AU、IN、JP、DE、FR、BR、MX；不传 region 是全球榜。
+调 DataXAPI 的 X（推特）趋势榜接口，region 传国家的两位代码，就能拿到这个国家当前前 30 个趋势和名次。支持 10 个国家：US、GB、CA、AU、IN、JP、DE、FR、BR、MX；不传 region 是全球榜。DataXAPI 有多个X（推特）接口，一次 $0.0003 起，失败不收费。试用金 $0.1，能调几次取决于接口单价。
 
 完整说明：https://dataxapi.com/zh/answers/how-to-get-x-trends-for-a-country/?ref=gh-x-twitter-api
 
@@ -168,4 +168,4 @@ X 官方 API 读 1,000 条推文 $5（每条 $0.005）。用 DataXAPI，搜帖�
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2ab257e9aaf88344、价格版本 161；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-x-twitter-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 bcc5f20474afd972、价格版本 169；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-x-twitter-api) 为准。</sub>

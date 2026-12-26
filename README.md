@@ -130,25 +130,25 @@ No. One DataXAPI key is all you need. You sign up with an email address or a Goo
 
 ### Twitter (X) API alternatives in 2026: price per 1,000 tweets compared
 
-X's own API charges $5 for 1,000 tweets ($0.005 a post read). With DataXAPI a search, or an account's latest posts, is $0.002 a call of about 20, so 1,000 tweets come to about $0.1, with no subscription and no X developer account. The other services' public prices run from $0.1 to $1.5 per 1,000, some after a monthly plan (each read on its pricing page on 2026-12-03).
+X's own API charges $5 for 1,000 tweets ($0.005 a post read). With DataXAPI a search, or an account's latest posts, is $0.002 a call of about 20, so 1,000 tweets come to about $0.1, with no subscription and no X developer account. The other services' public prices run from $0.1 to $1.5 per 1,000, some after a monthly plan (each read on its pricing page on 2026-12-03). The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/x-twitter-api-alternatives-price-per-1000-tweets/?ref=gh-x-twitter-api
 
 ### Watching X (Twitter) accounts, and the official API costs too much: what now?
 
-20 accounts checked once a day come to $1.2 a month with DataXAPI: x.users.posts.list reads an account's latest posts by its handle, about 20 for $0.002 a call, with no X developer account. X's own API charges by what it returns: $0.005 for each post read, as its pricing page said on 2026-11-04.
+20 accounts checked once a day come to $1.2 a month with DataXAPI: x.users.posts.list reads an account's latest posts by its handle, about 20 for $0.002 a call, with no X developer account. X's own API charges by what it returns: $0.005 for each post read, as its pricing page said on 2026-11-04. DataXAPI reads X (Twitter) with 20+ endpoints, from $0.0003 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/watch-x-accounts-official-api-too-expensive/?ref=gh-x-twitter-api
 
 ### How to get only an X account's own posts, without retweets
 
-1 call a page: x.users.posts.list with the username, tab=posts by default, gives the profile's Posts tab at $0.002 a page; its retweets are marked by ext.is_retweet, and leaving them out leaves the account's own posts. tab=replies gives only the account's own replies, tab=media its posts with media.
+1 call a page: x.users.posts.list with the username, tab=posts by default, gives the profile's Posts tab at $0.002 a page; its retweets are marked by ext.is_retweet, and leaving them out leaves the account's own posts. tab=replies gives only the account's own replies, tab=media its posts with media. DataXAPI reads X (Twitter) with 20+ endpoints, from $0.0003 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/x-own-posts-without-retweets/?ref=gh-x-twitter-api
 
 ### How do I get X (Twitter) trends for a country?
 
-Call DataXAPI's X (Twitter) trends with the country's two-letter code as region, and you get its top 30 trends with their rank. Ten countries are covered: US, GB, CA, AU, IN, JP, DE, FR, BR and MX; without region the list is worldwide.
+Call DataXAPI's X (Twitter) trends with the country's two-letter code as region, and you get its top 30 trends with their rank. Ten countries are covered: US, GB, CA, AU, IN, JP, DE, FR, BR and MX; without region the list is worldwide. DataXAPI reads X (Twitter) with 20+ endpoints, from $0.0003 a call; failed calls are free. Trial credit: $0.1, charged at each endpoint’s price.
 
 The whole answer: https://dataxapi.com/answers/how-to-get-x-trends-for-a-country/?ref=gh-x-twitter-api
 
@@ -171,4 +171,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 2ab257e9aaf88344, price book 161; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-x-twitter-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog bcc5f20474afd972, price book 169; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-x-twitter-api) has the current ones.</sub>
