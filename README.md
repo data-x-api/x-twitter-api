@@ -17,6 +17,14 @@ The X (Twitter) API from DataXAPI searches tweets with X's search operators and 
 | Export an account's followers | [`x.users.followers.list`](https://dataxapi.com/apis/x/users/followers/list/?ref=gh-x-twitter-api) | $0.0001 an item, at most $0.02 a call |  |
 | Trends of a country | [`x.trends.list`](https://dataxapi.com/apis/x/trends/list/?ref=gh-x-twitter-api) | $0.009 a call | [Read](https://dataxapi.com/guides/x-trends-by-country/) |
 
+## No code: export free on the site
+
+Open the page, paste a link and save the CSV. **No sign-up**, free, with a daily limit:
+
+- [X reply export](https://dataxapi.com/tools/x-reply-export/?ref=gh-x-twitter-api): the first 100
+
+To export while you browse, use the [browser extension](https://dataxapi.com/tools/browser-extension/?ref=gh-x-twitter-api): one click saves comments, posts and search results to Excel, pay per use past the free part.
+
 ## Quick start
 
 [Create a key](https://dataxapi.com/signin/?button=gh-x-twitter-api), put it in `DATAXAPI_API_KEY`, then:
@@ -171,4 +179,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 974cce55a7e1570e, price book 184; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-x-twitter-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog a9552af8358abaeb, price book 186; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-x-twitter-api) has the current ones.</sub>
