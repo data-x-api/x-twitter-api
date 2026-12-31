@@ -182,4 +182,4 @@ X 官方 API 读 1,000 条推文 $5（每条 $0.005）。用 DataXAPI，搜帖�
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 25282316053e765a、价格版本 196；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-x-twitter-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 d47997e3f68b38b0、价格版本 197；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-x-twitter-api) 为准。</sub>
